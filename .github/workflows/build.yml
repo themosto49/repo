@@ -16,14 +16,14 @@ jobs:
           bzip2 -k -f Packages
           gzip -k -f Packages
           cat > Release <<EOF
-          Origin: My Repo
-          Label: My Repo
+          Origin: Mosto's Repo
+          Label: Mosto's Repo
           Suite: stable
           Version: 1.0
           Codename: ios
           Architectures: iphoneos-arm64
           Components: main
-          Description: My rootless repo
+          Description: my repo
           EOF
       - name: Commit
         run: |
