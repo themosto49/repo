@@ -14,3 +14,19 @@ Description: Simple tweak that lets you rename app icon labels.
 Author: themosto49
 Name: NameSwap
 
+Package: com.themosto49.ringertorch
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: themosto49
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.themosto49.ringertorch_1.0.0_iphoneos-arm64.deb
+Size: 3410
+MD5sum: ca4bd4a9f56968df7a50cdb8178f7cd8
+SHA1: d252b6afba379b7789b7660d5df615009f942281
+SHA256: fbb93824794502b82cdedf26634cab16b9abe68d0d3f37258a2296650b06319d
+Section: Tweaks
+Description: Toggles the flashlight with the ringer switch
+Author: themosto49
+Name: RingerTorch
+
